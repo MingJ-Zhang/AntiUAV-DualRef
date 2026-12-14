@@ -1,0 +1,25 @@
+# Default DualRef-VQA hyperparameters matching IEEE TAES manuscript
+kca:
+  pool_size: 24
+  pair_budget: 4          # 4 ordered pairs = 8 encoded frames
+  deadzone_tau: 0.003
+  reproj_thresh: 0.004
+  min_inlier_ratio: 0.45
+  mask_scale: 1.5
+  alpha_c: 10.0
+  alpha_m: 2.0
+  alpha_eta: 0.5
+  alpha_t: 0.2
+  preferred_span: 0.25
+
+arr:
+  odd_hidden_dim: 128
+  use_bias: false
+
+training:
+  lambda_dir: 0.25
+  lambda_cons: 0.10
+  lora_rank: 16
+  lora_alpha: 32
+  learning_rate: 2.0e-4
+  seed: 42

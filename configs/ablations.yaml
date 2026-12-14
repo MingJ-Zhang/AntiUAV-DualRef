@@ -1,0 +1,18 @@
+# Factorial ablation presets corresponding to Table V (Qwen3.5-4B & InternVL3.5-8B)
+ablations:
+  base:
+    sampling: uniform
+    enable_kca: false
+    enable_arr: false
+  kca_only:
+    sampling: kca
+    enable_kca: true
+    enable_arr: false
+  arr_only:
+    sampling: uniform
+    enable_kca: false
+    enable_arr: true
+  dualref_full:
+    sampling: kca
+    enable_kca: true
+    enable_arr: true

@@ -1,0 +1,13 @@
+# ARGUS-VQA synchronized RGB/IR configuration (Qwen3.5-4B backbone)
+inherits: default.yaml
+
+dataset:
+  name: argus
+  modalities: [vis, ir]
+  protocol_dir: ${DATA_ROOT}/protocol/argus
+  cache_dir: ${DATA_ROOT}/cache/argus/8
+
+model:
+  backbone: Qwen/Qwen3.5-4B-Instruct
+  frame_budget: 8
+  candidate_pool: 24

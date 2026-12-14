@@ -1,0 +1,8 @@
+numpy>=1.24
+opencv-python>=4.8
+pillow>=10.0
+torch>=2.1
+safetensors>=0.4
+transformers>=4.49
+peft>=0.12
+pytest>=8.0
