@@ -120,13 +120,4 @@ See [docs/DATASETS.md](docs/DATASETS.md) and [docs/EXPERIMENTS.md](docs/EXPERIME
   <img src="assets/fig8_qualitative.png" width="96%" alt="Qualitative Examples"/>
 </p>
 
-## Citation
-
-```bibtex
-@article{zhang2026dualref,
-  title   = {Breaking the Temporal Scaling Plateau in UAV Intent Understanding through Dual-Reference Disentanglement},
-  author  = {Zhang, Mingjie and Zhang, Xiangyin and Chen, Kai and Zhou, Yongxu},
-  journal = {IEEE Transactions on Aerospace and Electronic Systems},
-  year    = {2026}
-}
 ```
